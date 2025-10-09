@@ -1,10 +1,12 @@
 import React from "react";
-import { NavLink } from "react-router"
+import { NavLink, useLoaderData} from "react-router"
 import playstore from "../../assets/playstore.png";
 import appstore from "../../assets/appstore.png";
 import hero from "../../assets/hero.png";
 
+import Card from "./Card";
 const Home = () => {
+  const apps = useLoaderData();
   return (
     <div className="bg-[#f5f5f5]">
       <div className="max-w-[1440px] mx-auto pt-[40px] lg:pt-[80px] ">

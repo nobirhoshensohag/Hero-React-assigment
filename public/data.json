@@ -1,10 +1,10 @@
 [
   {
-    "image": "https://i.ibb.co.com/2171Ld1g/snappix.webp",
-    "title": "SnapPix",
-    "companyName": "PixelSoft Studios",
+    "image": "https://i.ibb.co.com/ccDZmMVW/spotify.webp",
+    "title": "Spotify",
+    "companyName": "Spotify AB",
     "id": 1,
-    "description": "SnapPix is your ultimate companion for capturing and transforming everyday moments into stunning visuals. With a wide range of AI-powered filters, artistic effects, and intuitive editing tools, SnapPix makes professional-quality photo editing simple and fun for everyone. Whether you're creating social media posts, personal memories, or professional content, SnapPix helps you enhance, crop, retouch, and stylize your images effortlessly. Explore endless creativity with our library of stickers, frames, and unique overlays. SnapPix is optimized for speed, performance, and user-friendly navigation, making it perfect for beginners and pros alike. Share your masterpieces instantly with friends and followers, and keep your memories beautifully organized in one secure place. With continuous updates and innovative features, SnapPix ensures that your creative journey never stops. Transform ordinary snapshots into extraordinary art and experience photography like never before.",
+    "description": "Spotify is a world-leading digital music, podcast, and audiobook streaming platform that revolutionized the way people listen to audio content. Founded in 2006 in Sweden, it offers access to more than 100 million songs and over 5 million podcasts from artists and creators across the globe. Users can search for specific songs, albums, or artists, or simply discover new music through curated playlists and personalized recommendations powered by Spotify’s advanced algorithms. Its “Discover Weekly” and “Release Radar” playlists tailor music to each listener’s unique taste, while its “Blend” feature merges multiple users’ preferences into one shared playlist. Spotify offers both free (ad-supported) and premium (subscription-based) tiers, with premium users enjoying ad-free listening, unlimited skips, and offline playback. It’s available on nearly every device—smartphones, computers, smart TVs, and even gaming consoles—allowing seamless listening anywhere. Beyond just streaming, Spotify has become a social experience where users can share music, follow friends, and explore what others are playing in real time. By giving both major and independent artists a global stage, Spotify has reshaped the modern music industry and continues to innovate through new features like live audio, lyrics integration, and podcasts.",
     "size": 45.8,
     "reviews": 12458,
     "ratingAvg": 4.5,
@@ -18,11 +18,11 @@
     ]
   },
   {
-    "image": "https://i.ibb.co.com/Wps08y7X/fittrack.webp",
-    "title": "FitTrack Pro",
-    "companyName": "Wellness Works Inc.",
+    "image": "https://i.ibb.co.com/PZvcTN4J/tander.webp",
+    "title": "Tinder",
+    "companyName": "Match Group.",
     "id": 2,
-    "description": "FitTrack Pro is your personal fitness companion designed to help you achieve your health goals efficiently and safely. Track workouts, monitor your nutrition, and keep an eye on your sleep patterns with accurate, real-time insights. FitTrack Pro offers customizable workout plans for all levels, from beginners to advanced athletes, and provides detailed analytics to help you optimize performance. The app includes interactive challenges, milestone rewards, and friendly reminders to keep you motivated. With an intuitive interface and seamless syncing across devices, you can log your progress anywhere, anytime. Discover expert tips, nutritional guidance, and personalized routines to enhance your fitness journey. FitTrack Pro is more than just a tracker; it's your personal coach and motivator, helping you build a healthier, stronger, and more active lifestyle, all within one beautifully designed app.",
+    "description": "Tinder is a globally popular dating and social discovery app that connects people based on mutual interests and location. Users create a profile with photos and a short bio, then swipe right to “like” or left to “pass” on other profiles. When two users like each other, they “match” and can begin chatting within the app. Tinder offers features like “Super Like,” “Boost,” and “Passport” to expand visibility and connect with people worldwide. It’s widely used for dating, meeting new people, and exploring social connections in both casual and serious relationships.",
     "size": 72.3,
     "reviews": 8021,
     "ratingAvg": 4.2,
@@ -36,11 +36,11 @@
     ]
   },
   {
-    "image": "https://i.ibb.co.com/pvvBwDcY/notenest.webp",
-    "title": "NoteNest",
-    "companyName": "Cloudy Labs",
+    "image": "https://i.ibb.co.com/cKxNxqJy/weather-app.webp",
+    "title": "Weather App",
+    "companyName": "Google Weather",
     "id": 3,
-    "description": "NoteNest is the smart way to capture your thoughts, ideas, and tasks in one organized digital space. With NoteNest, you can quickly jot down notes, create checklists, attach files, and categorize everything with intuitive tags and folders. Designed for both productivity enthusiasts and casual users, NoteNest syncs seamlessly across devices so your notes are always accessible, whether on mobile, tablet, or desktop. Rich formatting tools, voice-to-text support, and customizable templates help you create notes that fit your personal style. Collaborate with colleagues, share ideas, and track project progress with ease. NoteNest combines simplicity and powerful organization tools, making it perfect for students, professionals, and anyone looking to stay on top of their daily tasks. Experience a new level of clarity, focus, and creativity, all in one sleek, user-friendly app.",
+    "description": "Weather apps are essential tools that provide users with accurate and real-time updates about weather conditions across the globe. These applications collect and analyze data from satellites, radar systems, and meteorological stations to offer detailed forecasts for temperature, precipitation, wind speed, humidity, UV index, and air quality. Users can view hourly, daily, and extended forecasts for their location or any city worldwide. Many modern weather apps use artificial intelligence and predictive modeling to increase forecast precision. Interactive radar maps show storms, cloud movements, and rainfall intensity, while alerts notify users about severe weather like hurricanes, heatwaves, or snowstorms. Integration with smartphones and smartwatches allows quick access to updates, while widgets and voice assistant support (e.g., Siri or Google Assistant) ensure convenience. Some apps even provide lifestyle-based insights, such as the best time to exercise, travel, or water your plants. Overall, weather apps have evolved from simple temperature checkers into comprehensive environmental awareness tools that help users plan their day safely and efficiently.",
     "size": 38.6,
     "reviews": 6570,
     "ratingAvg": 4.7,
@@ -72,11 +72,11 @@
     ]
   },
   {
-    "image": "https://i.ibb.co.com/HLhBw0fh/cityrider.jpg",
-    "title": "CityRider",
-    "companyName": "UrbanTech Mobility",
+    "image": "https://i.ibb.co.com/gZxMDVV2/tripadvisor.webp",
+    "title": "Tripadvisor",
+    "companyName": "Tripadvisor Inc",
     "id": 5,
-    "description": "CityRider makes urban commuting effortless and flexible. Instantly book bikes, scooters, or cabs, and navigate your city with ease and confidence. With real-time tracking, transparent pricing, and smart route suggestions, CityRider helps you save time and enjoy a smooth ride. Designed for busy city dwellers, CityRider offers secure payment options, customizable ride preferences, and safety notifications for peace of mind. Plan trips in advance or ride spontaneously — the app adapts to your schedule. With a clean, intuitive interface and reliable vehicle availability, CityRider transforms everyday transportation into a convenient and enjoyable experience. Whether you’re heading to work, exploring the city, or running errands, CityRider makes moving around faster, safer, and smarter.",
+    "description": "Tripadvisor is one of the largest and most trusted travel platforms in the world. It helps millions of travelers plan their trips by providing reviews, photos, and ratings of hotels, restaurants, attractions, and destinations. Users can compare prices from different booking sites, read honest reviews from other travelers, and even book accommodations and activities directly through the app. Tripadvisor also offers features such as travel guides, forums, and customized itineraries, making it an all-in-one platform for trip planning. Its transparent review system and massive user base make it a go-to source for reliable travel advice and inspiration.",
     "size": 64.2,
     "reviews": 9350,
     "ratingAvg": 3.9,
@@ -90,9 +90,9 @@
     ]
   },
   {
-    "image": "https://i.ibb.co.com/4R5FzqFK/langly.jpg",
-    "title": "Langly",
-    "companyName": "EduNova Ltd.",
+    "image": "https://i.ibb.co.com/KxzS9sc3/movies-app.webp",
+    "title": "Video Editing App",
+    "companyName": "Examples: StarMaker Interactive, QuVideo Inc.",
     "id": 6,
     "description": "Langly turns language learning into an exciting, interactive journey. Whether you’re starting a new language or polishing existing skills, Langly’s engaging lessons, quizzes, and speech recognition tools help you learn effectively. Track your progress with visual dashboards, receive personalized recommendations, and participate in challenges to stay motivated. Langly covers vocabulary, grammar, and pronunciation, offering real-life conversational exercises that make learning practical and enjoyable. With offline mode, immersive content, and AI-powered tips, Langly adapts to your pace and learning style. Whether for travel, work, or personal enrichment, Langly empowers you to communicate confidently and broaden your horizons. Dive into a new language and experience a fun, rewarding, and efficient way to learn with Langly.",
     "size": 89.5,
@@ -180,21 +180,21 @@
     ]
   },
   {
-    "image": "https://i.ibb.co.com/LzRpc30w/shopsmart.webp",
-    "title": "ShopSmart",
-    "companyName": "Dealify Technologies",
+    "image": "https://i.ibb.co.com/LDgb9qzw/canva.webp",
+    "title": "Canva: AI Video & Photo Editor",
+    "companyName": "Canva",
     "id": 11,
-    "description": "ShopSmart makes finding the best deals effortless. Compare prices across multiple stores, track discounts, and receive personalized shopping recommendations based on your preferences. ShopSmart features smart notifications for sales, flash deals, and price drops so you never miss an opportunity to save. Organize your wishlist, track orders, and manage loyalty rewards all in one place. With an intuitive interface and secure data handling, ShopSmart simplifies online shopping and helps you make informed purchasing decisions. Whether you're shopping for essentials or hunting for the perfect gift, ShopSmart ensures a faster, smarter, and more enjoyable shopping experience.",
-    "size": 70.0,
-    "reviews": 14200,
-    "ratingAvg": 4.0,
-    "downloads": 5200000,
+    "description": "Canva makes design simple for everyone. Create stunning graphics, social media posts, logos, presentations, and more — all in one easy-to-use platform. With thousands of customizable templates and intuitive drag-and-drop tools, Canva helps you bring your ideas to life in minutes. Whether you’re a student, business owner, or creative professional, Canva empowers you to design, share, and inspire — anytime, anywhere.",
+    "size": 11.0,
+    "reviews": 22083534,
+    "ratingAvg": 4.4,
+    "downloads": 500000000,
     "ratings": [
-      { "name": "1 star", "count": 1200 },
-      { "name": "2 star", "count": 1300 },
-      { "name": "3 star", "count": 2100 },
-      { "name": "4 star", "count": 3200 },
-      { "name": "5 star", "count": 6400 }
+      { "name": "1 star", "count": 2083534 },
+      { "name": "2 star", "count": 1700000 },
+      { "name": "3 star", "count": 3000000 },
+      { "name": "4 star", "count": 5000000 },
+      { "name": "5 star", "count": 10300000 }
     ]
   },
   {
