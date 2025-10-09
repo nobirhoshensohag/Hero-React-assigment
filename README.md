@@ -1,6 +1,8 @@
 # 📱 Installation Apps
+<p align="center">
+  <img src="https://i.ibb.co.com/XxbmFXCm/hero.png" width="80%" alt="App Banner"/>
+</p>
 
-![Banner](https://i.ibb.co.com/XxbmFXCm/hero.png)
 
 Discover all your installed apps and stay updated with the latest trending applications developed by us.  
 Manage, explore, and enjoy your apps effortlessly!
