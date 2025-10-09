@@ -2,10 +2,8 @@
 
 ![Banner](https://i.ibb.co.com/XxbmFXCm/hero.png)
 
-> Discover all your installed apps and stay updated with the latest trending applications developed by us.  
-> Manage, explore, and enjoy your apps effortlessly!
-
----
+Discover all your installed apps and stay updated with the latest trending applications developed by us.  
+Manage, explore, and enjoy your apps effortlessly!
 
 ## 🚀 Features
 
