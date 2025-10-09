@@ -1,14 +1,11 @@
 # 📱 Installation Apps
-<p align="center">
-  <img src="https://i.ibb.co.com/XxbmFXCm/hero.png" width="80%" alt="App Banner"/>
-</p>
 
+![Banner](https://i.ibb.co.com/b5pKWMy5/Screenshot-10.png)
 
 Discover all your installed apps and stay updated with the latest trending applications developed by us.  
 Manage, explore, and enjoy your apps effortlessly!
 
-## 🚀 Features
-
+## ✨ Features
 - ✅ View all installed applications in a sleek grid.  
 - ✅ Live search to quickly find any app.  
 - ✅ App details page with ratings, reviews, downloads, and description.  
@@ -16,8 +13,6 @@ Manage, explore, and enjoy your apps effortlessly!
 - ✅ Loading spinners for smooth UX.  
 - ✅ Responsive design (Mobile, Tablet, Desktop).  
 - ✅ Toast notifications for user actions.
-
----
 
 ## 🛠️ Tech Stack
 
@@ -29,7 +24,7 @@ Manage, explore, and enjoy your apps effortlessly!
 - **Local Storage:** Custom utility for installed apps  
 - **Charts:** Custom Ratings Chart  
 
----
+--- 
 
-## 🌐 Live Demo
+🔗 **Live Demo:** 
 [Click here to view live application](https://hero-react-assigment.netlify.app/)
