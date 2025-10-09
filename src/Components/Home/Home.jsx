@@ -75,9 +75,35 @@ const Home = () => {
           </div>
         </div>
       </div>
-    </div>
+    
+    <div className="text-center max-w-[1440px] mx-auto py-[64px] lg:py-[80px]">
+
+          <h3 className="text-[48px] font-bold">Trending Apps</h3>
+          
+          <p className="lg:text-[20px] text-sm text-gray-500">
+            Explore All Trending Apps on the Market developed by us
+          </p>
+        </div>
+        <div className="grid grid-cols-1 lg:grid-cols-4 max-w-[1440px] mx-auto gap-4 ">
+          {apps.slice(1, 9).map((app) => (
+            <Card app={app} key={app.id} />
+          ))}
+        </div>
+        <div className="flex justify-center pb-80 mt-10">
+          <NavLink
+            to="apps"
+            className="btn btn-lg text-white [background:linear-gradient(125.07deg,#632EE3,#9F62F2_100%)]"
+          >
+            Show All
+          </NavLink>
+        </div>
+      </div>
+    
   );
 };
 
-
 export default Home;
+
+
+
+

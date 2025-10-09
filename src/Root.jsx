@@ -1,6 +1,7 @@
 import React, { createContext, useEffect, useState } from "react";
 import Header from "./Components/Header/Header";
 import { Outlet, useLoaderData, useLocation } from "react-router";
+
 import Footer from "./Footer/Footer";
 import {
   addToLocalStorage,
@@ -8,6 +9,7 @@ import {
 } from "./Utility/addToLocalStorage";
 import Loader from "./Components/Loader/Loader";
 import { toast, ToastContainer } from "react-toastify";
+import App2 from "./Components/Apps/App2";
 export const AppsContext = createContext([]);
 export const HandleInstallContext = createContext(() => {});
 export const HandleUninstallContext = createContext(() => {});
@@ -39,17 +41,21 @@ const Root = () => {
   return (
     <div>
       <Header />
+      
       <HandleUninstallContext.Provider value={handleUninstall}>
         <HandleInstallContext.Provider value={handleInstall}>
           <AppsContext.Provider value={apps}>
             {isNavigating && <Loader />}
       
         <Outlet />
+        
         </AppsContext.Provider>
         </HandleInstallContext.Provider>
       </HandleUninstallContext.Provider>
+      
 
         <Footer/>
+        <ToastContainer/>
     </div>
   );
 };
