@@ -268,6 +268,44 @@
       { "name": "4 star", "count": 3400 },
       { "name": "5 star", "count": 7650 }
     ]
+  },
+
+  {
+    "image": "https://i.ibb.co.com/Hp9gw77v/app.webp",
+    "title": "Google Apps Script",
+    "companyName": "Google LLC",
+    "id": 16,
+    "description":"Google Apps Script is a cloud-based scripting platform developed by Google that allows users to automate, extend, and integrate various Google Workspace applications such as Sheets, Docs, Gmail, and Forms. Launched in 2009, it enables users to write JavaScript-based code directly in the browser, automating repetitive tasks and improving productivity. For example, users can create custom functions in Google Sheets, automatically send emails from Gmail, or generate personalized reports from data. Apps Script also supports APIs, allowing developers to connect Google services with external systems. Its easy-to-use code editor and online deployment features make it accessible to both beginners and professionals. Scripts can be triggered by events, time schedules, or user actions, making automation seamless. Additionally, Apps Script allows businesses to build lightweight internal tools, dashboards, and add-ons without needing complex infrastructure. By combining simplicity with flexibility, Google Apps Script has become a vital tool for automating workflows, saving time, and enhancing collaboration within the Google ecosystem.",
+    "size": 65.3,
+    "reviews": 13300,
+    "ratingAvg": 4.7,
+    "downloads": 4000000,
+    "ratings": [
+      { "name": "1 star", "count": 400 },
+      { "name": "2 star", "count": 550 },
+      { "name": "3 star", "count": 6650 },
+      { "name": "4 star", "count": 2400 },
+      { "name": "5 star", "count": 3300 }
+    ]
+  },
+
+  {
+    "image": "https://i.ibb.co.com/PnCZx5t/shizuku.webp",
+    "title": "Shizuku",
+    "companyName": "Xingchen & Rikka",
+    "id": 17,
+    "description":"Shizuku is an advanced Android utility app that allows users and developers to access powerful system-level features without the need for traditional root permissions. Created by Rikka Apps, Shizuku acts as a secure bridge between normal Android applications and the system’s privileged APIs, enabling enhanced functionality while maintaining safety and stability. Essentially, it lets apps perform tasks that usually require root access—such as modifying system settings, managing permissions, or automating device functions—through Android’s ADB (Android Debug Bridge) interface. Users can start Shizuku using ADB on a computer or through wireless debugging on Android 11 and later, eliminating the risks commonly associated with rooting.",
+    "size": 2.1,
+    "reviews": 34300,
+    "ratingAvg": 4.4,
+    "downloads": 10000000,
+    "ratings": [
+      { "name": "1 star", "count": 300 },
+      { "name": "2 star", "count": 1300 },
+      { "name": "3 star", "count": 2700 },
+      { "name": "4 star", "count": 16000 },
+      { "name": "5 star", "count": 14000 }
+    ]
   }
 ]
 

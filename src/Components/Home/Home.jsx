@@ -75,7 +75,7 @@ const Home = () => {
           </div>
         </div>
       </div>
-    
+    <div>
     <div className="text-center max-w-[1440px] mx-auto py-[64px] lg:py-[80px]">
 
           <h3 className="text-[48px] font-bold">Trending Apps</h3>
@@ -98,7 +98,7 @@ const Home = () => {
           </NavLink>
         </div>
       </div>
-    
+    </div>
   );
 };
 
